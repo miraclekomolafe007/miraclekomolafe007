@@ -1,39 +1,26 @@
-<h1>Hi, I'm Miracle! <br/><a href="https://github.com/laekside007">IT and </a> <a href="https://www.linkedin.com/in/miracle-komolafe-9a224b271/">Cybersecurity Professional</a>
-<h2>👨‍💻 IT Projects</h2>
+# Hi, I'm Miracle 👋
 
-- <b>Active Directory</b>
-  - [Creating admin account and assigning domain admin group on AD](https://github.com/lakeside007/Creating_admin_account_and_assigning_domain_admin_group_on_AD)
-  - [Utilizing a script on PowerShell ISE to automate the creation of 1,001 domain users]( https://github.com/lakeside007/PowerShell-automation-for-bulk-AD-users-creation/tree/main)
-  - [Installing and configuring DHCP and DHCP Scope on AD Environment](https://github.com/lakeside007/Installing-DHCP-config-on-Active-Directory/blob/main/README.md)
-- <b>Linux</b>
-  - [Encryption, Decryption & Hashing](https://github.com/lakeside007/Encryption-Decryption-and-Hashing-using-Linux-CLI/blob/main/README.md) 
-- <b>PowerShell</b>
+**Hybrid Infrastructure Engineer.** I build and document hands-on infrastructure labs: Azure networking, Windows Server and Active Directory, Linux and security basics. Currently preparing for the Microsoft **AZ-700** (Azure Network Engineer) exam.
 
-- <b>DNS, DHCP, Proxy Server and Load Balancer</b>
-  
-- <b>Python</b>
+## Featured labs
 
-<h2>Cybersecurity Projects</h2>
+| Lab | What it shows |
+|---|---|
+| [Azure Virtual WAN: P2S VPN with Entra group pools](https://github.com/miraclekomolafe007/vwan-p2s-entra-group-pools) | One VPN gateway, three Entra groups, three address pools, and NSGs that allow or block access by pool. Includes packet captures and a [Medium write-up](https://medium.com/@miraclekomolafe007/one-vpn-tunnel-three-kinds-of-users-azure-vwan-role-based-nsgs-and-entra-groups-45162872d291). |
+| [Azure private batch release lab](https://github.com/miraclekomolafe007/azure-private-batch-release-lab) | WireGuard remote access, private endpoint, private DNS and managed identity access to a storage account with public access turned off. |
+| [Active Directory labs](https://github.com/miraclekomolafe007/active-directory-labs) | Domain admin account, DHCP scope, and bulk creation of 1,000 users with PowerShell. |
+| [Cybersecurity portfolio](https://github.com/miraclekomolafe007/Cybersecurity-Portfolio) | Security assessment write-ups, Splunk, Wireshark and Linux exercises. |
 
+## What I work with
 
+**Azure:** Virtual WAN, VPN Gateway, NSGs, Private Link, Private DNS, Log Analytics (KQL), Entra ID
+**Infrastructure:** Terraform, WireGuard, Windows Server, Active Directory, PowerShell, Linux
+**Analysis:** Wireshark, packet captures, Splunk
 
-<h2> 🤳 Connect with me:</h2>
+## Writing
 
-[<img align="left" alt="JoshMadakor | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+I write up my labs on [Medium](https://medium.com/@miraclekomolafe007).
 
-[linkedin]: https://www.linkedin.com/in/miracle-komolafe-9a224b271/
+## Connect
 
-<!--
-**joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/miracle-komolafe-9a224b271/) · [Medium](https://medium.com/@miraclekomolafe007)
