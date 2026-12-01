@@ -1,6 +1,6 @@
 # Hi, I'm Miracle 👋
 
-**Hybrid Infrastructure Engineer.** I build and document hands-on infrastructure labs: Azure networking, Windows Server and Active Directory, Linux and security basics. Currently preparing for the Microsoft **AZ-700** (Azure Network Engineer) exam.
+**Hybrid Infrastructure Engineer.** Specialized in on-prem & cloud networking.
 
 ## Featured labs
 
