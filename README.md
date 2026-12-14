@@ -18,6 +18,7 @@
 **Azure:** Virtual WAN, ExpressRoute, VPN Gateways, Firewalls, Load Balancers, NSGs, Private Link, Private DNS, Log Analytics (KQL), Entra ID, etc.
 **Infrastructure:** Terraform, WireGuard, Windows Server, Active Directory, PowerShell, Linux, Endpoint Management Systems and more.
 **Networking:** Cisco, Juniper, Routing, Switching, Firewalls, SDWAN, Cloud Networking.
+
 **Security and analysis:** Microsoft Sentinel, IDPS, Action1, KQL, Wireshark, packet captures, Splunk, etc.
 
 ## Writing
