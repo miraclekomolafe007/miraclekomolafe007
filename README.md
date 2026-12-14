@@ -1,6 +1,6 @@
 # Hi, I'm Miracle 👋
 
-**Hybrid Infrastructure Engineer.** Specialized in on-prem & cloud networking.
+**Hybrid Infrastructure Engineer.** Specialized in available and secure on-prem & cloud networking.
 
 ## Featured labs
 
