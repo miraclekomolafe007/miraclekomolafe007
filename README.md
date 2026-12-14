@@ -15,10 +15,10 @@
 
 ## What I work with
 
-**Azure:** Virtual WAN, VPN Gateway, NSGs, Private Link, Private DNS, Log Analytics (KQL), Entra ID
-**Infrastructure:** Terraform, WireGuard, Windows Server, Active Directory, PowerShell, Linux
-**Networking:** VRF-Lite, OSPF, HQoS, ECMP, BFD (Cisco Modeling Labs)
-**Security and analysis:** Microsoft Sentinel, KQL, Wireshark, packet captures, Splunk
+**Azure:** Virtual WAN, ExpressRoute, VPN Gateways, Firewalls, Load Balancers, NSGs, Private Link, Private DNS, Log Analytics (KQL), Entra ID, etc.
+**Infrastructure:** Terraform, WireGuard, Windows Server, Active Directory, PowerShell, Linux, Endpoint Management Systems and more.
+**Networking:** Cisco, Juniper, Routing, Switching, Firewalls, SDWAN, Cloud Networking.
+**Security and analysis:** Microsoft Sentinel, IDPS, Action1, KQL, Wireshark, packet captures, Splunk, etc.
 
 ## Writing
 
